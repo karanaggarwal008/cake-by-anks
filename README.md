@@ -140,7 +140,7 @@ The website has been developed for presentation to the business owner. Direct co
 
 **Live Website:** (https://karanaggarwal008.github.io/cake-by-anks/).
 
-**Source Code Repository:** https://github.com/karanaggarwal008/cake-by-anks/edit/main/README.md.
+**Source Code Repository:** https://github.com/karanaggarwal008/cake-by-anks/.
 
 ---
 
