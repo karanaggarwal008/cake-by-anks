@@ -138,9 +138,9 @@ The website has been developed for presentation to the business owner. Direct co
 
 ## 11. Project Links
 
-**Live Website:** To be added upon deployment.
+**Live Website:** (https://karanaggarwal008.github.io/cake-by-anks/).
 
-**Source Code Repository:** This GitHub repository.
+**Source Code Repository:** https://github.com/karanaggarwal008/cake-by-anks/edit/main/README.md.
 
 ---
 
