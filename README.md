@@ -130,13 +130,7 @@ Depending on the requirements of the business, the website could subsequently in
 
 However, the current version focuses on establishing a functional digital presence and simplifying the customer enquiry process without introducing unnecessary operational or financial requirements.
 
-## 10. Business Interaction and Project Status
-
-The initial website requirements were derived from the business's publicly available information, social media presence and observed business model.
-
-The website has been developed for presentation to the business owner. Direct consultation, formal approval and feedback from the owner are pending.
-
-## 11. Project Links
+## 10. Project Links
 
 **Live Website:** (https://karanaggarwal008.github.io/cake-by-anks/).
 
